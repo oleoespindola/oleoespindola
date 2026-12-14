@@ -1,8 +1,4 @@
-<div align="center">
-  <img src="https://lh3.googleusercontent.com/pw/AP1GczN6L_9WvAzElh1HEtyb0AYg5t7dV7pyVKIKaxrPSG_-xzhJt5b0ToJVuQwKu6VlPgM17HOGr0Opd0u1aeggpC0_eQsqYw3xNe52L9tnLDUKjQaglz5-xnVd47lfmV6U32sZJCipGa1g2o28p8cZMIjgKQ=w1283-h1027-s-no?authuser=0" height="250" />
-</div>
 
-<br />
 
 <div align="center">
   <a href="https://www.linkedin.com/in/oleoespindola/" target="_blank">
@@ -27,17 +23,12 @@
 
 ### Desenvolvedor Full Stack
 
-👨🏾‍🎓 Bacharel em **Ciência da Computação**
-
-💡 Aqui no GitHub eu compartilho meus projetos, estudos e experiências.
+👨🏾‍🎓 Bacharel em **Ciência da Computação** com experiência em desenvolvimento Python back-end.
+Especialista em arquitetura de microserviços, integração de sistemas e automação de processos
+críticos. Histórico de refatoração de código legado de linhas procedurais para orientação a objetos.
+Implementação de pipelines de dados escaláveis com RabbitMQ, retry logic e logging corporativo.
 
 📍 Bauru, SP.
-
-<br />
-
-## 💻 Tech Stack
-
-![python](https://img.shields.io/badge/python-gray?logo=python&style=for-the-badge)
 
 ## 🔥 My Stats
 
